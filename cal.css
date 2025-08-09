@@ -1,0 +1,64 @@
+body{
+    background-image: url("6322078.jpg");
+    background-position: center;
+    display: flex;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
+    height: 100vh;           /* full page height */
+    margin: 0; 
+}
+.calculator input{
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    border-width: 0px;
+    background-color: rgba(222, 220, 220, 0.438);
+    margin: 0 auto;
+    width: 400px;
+    height: 50px;
+    display: block;
+    
+}
+#display{
+    color: white;
+}
+#key{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 25px;
+    gap: 10px;
+    margin: 0px;
+}
+button{
+    color: white;
+    background-color: rgba(160, 160, 160, 0.513);
+    backdrop-filter: blur(20px);
+    width: 100px;
+    height: 100px;
+    border-width: 0px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: xx-large;
+    font-weight: bolder;
+
+}
+.calculator{
+    background-color: rgba(32, 32, 32, 0.163);
+    padding-top: 70px;
+    backdrop-filter: blur(20px);
+    width: 480px;
+    border-radius: 40px;
+    
+}
+
+button:hover{
+    background-color: rgba(83, 165, 253, 0.45);
+    transition: cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.stylebut{
+    background-color: rgba(0, 119, 255, 0.535);
+    backdrop-filter: blur(20px);
+    font-size: xx-large;
+    font-weight: bolder;
+}
